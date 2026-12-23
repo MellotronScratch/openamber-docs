@@ -11,14 +11,15 @@ De eerste keer zet je de firmware via USB op het bord. Daarna gaan updates via h
 Je hebt een computer met Chrome, Edge of Firefox (versie 151 of nieuwer) nodig en een USB-C-kabel die ook data doorgeeft (sommige laadkabels doen dat niet).
 
 1. Sluit het bord met de USB-C-kabel aan op je computer.
-2. Klik op de knop:
+2. Klik op **Verbind met je bord**:
 
    <FirmwareInstaller />
 
 3. De browser vraagt welk apparaat je wilt gebruiken. Kies het bord, meestal iets met **USB** in de naam, en klik op **Verbinden**.
-4. Klik op **Install OpenAmber** en bevestig met **Install**.
-5. Wacht tot de installatie klaar is en laat de kabel zolang zitten. Het venster kijkt daarna nog even of het bord om WiFi kan vragen; dat kan tot 10 seconden duren.
-6. Vraagt het venster om je WiFi-netwerk, kies het dan bij **Network**, vul het **Password** in en klik op **Connect**. Na **Device connected to the network!** is het bord online. Je hebt dan drie knoppen:
+4. De pagina leest welke chip op het bord zit en kiest in het keuzemenu de firmware die daarbij hoort. Controleer of het juiste bord is gekozen; zo niet, kies dan zelf een ander.
+5. Klik op **Installeer OpenAmber**. Er opent een venster: klik daarin op **Install OpenAmber** en bevestig met **Install**.
+6. Wacht tot de installatie klaar is en laat de kabel zolang zitten. Het venster kijkt daarna nog even of het bord om WiFi kan vragen; dat kan tot 10 seconden duren.
+7. Vraagt het venster om je WiFi-netwerk, kies het dan bij **Network**, vul het **Password** in en klik op **Connect**. Na **Device connected to the network!** is het bord online. Je hebt dan drie knoppen:
    - **Visit Device** opent de webinterface van het bord, op zijn IP-adres.
    - **Add to Home Assistant** voegt het bord toe aan Home Assistant.
    - **Logs & Console** toont wat het bord doet, handig als er iets niet werkt.
@@ -27,14 +28,14 @@ Je hebt een computer met Chrome, Edge of Firefox (versie 151 of nieuwer) nodig e
 
 De WiFi-gegevens gaan via de kabel naar het bord en niet via internet.
 
-De knop herkent zelf welke chip op je bord zit en installeert de nieuwste stabiele versie.
+De knop installeert altijd de nieuwste stabiele versie.
 
 ::: warning Draait OpenAmber al?
 De knop wist het hele bord, ook je instellingen. Gebruik voor een nieuwe versie [de update via het display](#updaten-en-updatekanaal).
 :::
 
 ::: warning Alleen voor deze borden
-Gebruik de knop alleen voor de Waveshare ESP32-S3 Touch LCD 5 inch, de Waveshare ESP32-P4 Touch LCD 7 inch en de Amber Control Module. De knop controleert de chip, niet het type bord: een ander bord met dezelfde chip krijgt firmware die er niet op werkt.
+Gebruik de knop alleen voor de Waveshare ESP32-S3 Touch LCD 5 inch, de Waveshare ESP32-P4 Touch LCD 7 inch en de Amber Control Module. De pagina herkent de chip, niet het type bord: zit dezelfde chip op een ander bord, dan werkt de voorgestelde firmware daar niet op.
 :::
 
 Tips:

@@ -478,11 +478,5 @@ export default defineUserConfig({
     toc: { slugify },
   },
 
-  bundler: viteBundler({
-    vuePluginOptions: {
-      template: {
-        compilerOptions: { isCustomElement: (tag) => tag === 'esp-web-install-button' },
-      },
-    },
-  }),
+  bundler: viteBundler(),
 })

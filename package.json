@@ -14,6 +14,7 @@
     "@vuepress/bundler-vite": "2.0.0-rc.30",
     "@vuepress/theme-default": "2.0.0-rc.132",
     "esp-web-tools": "^10.5.2",
+    "esptool-js": "^0.7.1",
     "sass-embedded": "^1.103.1",
     "vue": "^3.5.42",
     "vuepress": "2.0.0-rc.30"
